@@ -1,0 +1,8 @@
+{
+  "name": "Remix RANAH BELAJAR GO",
+  "description": "Portal ujian berbasis digital dengan penyimpanan bank soal, paket ujian, dan rekap nilai online di database PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
